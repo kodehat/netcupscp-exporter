@@ -1,4 +1,4 @@
-FROM golang:1.26.4-alpine3.23 AS backend
+FROM golang:1.27.1-alpine3.23 AS backend
 
 ARG VERSION=dev
 
